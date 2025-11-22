@@ -1,7 +1,7 @@
-streamlit
-pandas
+fastapi
+uvicorn
 numpy
-scikit-learn
 joblib
-matplotlib
 gdown
+pydantic
+scikit-learn
